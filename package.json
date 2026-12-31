@@ -1,0 +1,63 @@
+{
+  "name": "dsh-auto-continue",
+  "version": "1.1.0",
+  "description": "DSH 会话自动续跑监控：默认自动监控所有用户会话，在新会话创建后立即生效，本轮运行失败后按退避策略自动继续生成，左侧栏面板按会话名称显示监控记录。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "test"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "auto-continue",
+    "retry",
+    "session",
+    "auto-monitor",
+    "resume"
+  ],
+  "author": "DSH Auto Continue Contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TTZY123537/dsh-auto-continue.git"
+  },
+  "homepage": "https://github.com/TTZY123537/dsh-auto-continue#readme",
+  "bugs": {
+    "url": "https://github.com/TTZY123537/dsh-auto-continue/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}

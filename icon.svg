@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Auto Continue Monitor">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#10b981" opacity="0.12"/>
+  <path d="M47 22a18 18 0 0 0-31-3" fill="none" stroke="#10b981" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M14 12v9h9" fill="none" stroke="#10b981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 42a18 18 0 0 0 31 3" fill="none" stroke="#06b6d4" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M50 52v-9h-9" fill="none" stroke="#06b6d4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 33h6l3-6 5 12 4-8 3 2h7" fill="none" stroke="#059669" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 23l9 5-9 5z" fill="#06b6d4" opacity="0.95"/>
+</svg>

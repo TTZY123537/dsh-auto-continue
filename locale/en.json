@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto Continue Monitor",
+    "description": "Automatically monitors every user session: new sessions are monitored without manual setup and show \"Monitoring\" at the top right; after a turn failure the plugin resumes generation with backoff, and a sidebar panel lists monitored sessions by name."
+  }
+}
